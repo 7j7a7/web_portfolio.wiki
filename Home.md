@@ -1,8 +1,4 @@
-♡ ∩_∩ 
-  („• ֊ •„)♡
-|￣U U￣￣￣￣￣￣￣￣￣|
-|Report explaining code:     |   
-￣￣￣￣￣￣￣￣￣￣￣￣
+ # Report explaining code: 
 
 Requirements:
 Has to be on one page
@@ -11,15 +7,16 @@ Portfolio
 
 
 As the portfolio had to be on one page I tried to make a one page scroll website where I could have multiple sections in a single page rather than having multiple pages.
+
 Used a normal html template where each section was in a separate div tag with an ID for each part of the page (4 parts). The buttons would go to the section with the ID as i put the id in the href attribute instead of linking it to another page.
+
 I changed the scroll behaviour to smooth as i didnt want a sudden move to the next page and wanted to give the user the feel of scrolling through a page.
 
 And i fixed the issue with the text by removing ‘position:absolute;’ because it misaligned on bigger screens (sometimes) and just positioned it using percentages, tested it by going to developer tools and viewing it on different monitor sizes.
 
 Used soft colours and started by using different colours for each section so i could make sure it was scrolling down to each section but i liked it so i kept it that way.
-/)/)               (\(\
-( . .)            (. . )
-( づ   Dictionary : ⊂ )
+
+ ## Dictionary : 
 
 
 _**css:**_
@@ -46,13 +43,13 @@ _**css:**_
 
 
 _**Html:**_
-> Hr- creates a rule (line)
-> Link tag to link to stylesheet css
-> Nav tag to define navigation elements instead of using button tags that move to different sections
-> Button to create button on socials section 2.
-> Img for image 
-> P for paragraph to write info and to leave gaps
-> Br for break (space) between elements
+* > Hr- creates a rule (line)
+* > Link tag to link to stylesheet css
+* > Nav tag to define navigation elements instead of using button tags that move to different sections
+* > Button to create button on socials section 2.
+* > Img for image 
+* > P for paragraph to write info and to leave gaps
+* > Br for break (space) between elements
 
 
 
