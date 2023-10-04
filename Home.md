@@ -1,8 +1,9 @@
-♡  ∩____∩ 
+♡ ∩_∩ 
   („• ֊ •„)♡
-|￣U  U￣￣￣￣￣￣￣￣￣|
-|Report explaining code:|   
+|￣U U￣￣￣￣￣￣￣￣￣|
+|Report explaining code:     |   
 ￣￣￣￣￣￣￣￣￣￣￣￣
+
 Requirements:
 Has to be on one page
 Link to socials
